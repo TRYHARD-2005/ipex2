@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Gym Equipment Booking</title>
+</head>
+<body>
+  <form action="BookingConfirmation.html" method="post">
+    <h1>Online Gym Equipment Booking Form</h1>
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required><br><br>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required><br><br>
+
+    <label for="payment">Select a Payment Method</label>
+    <select id="payment" name="payment" required>
+      <option value="">--Choose a method--</option>
+      <option value="credit">Credit</option>
+      <option value="debit">Debit</option>
+      <option value="emi">EMI</option>
+      <option value="cash">Cash on Delivery</option>
+    </select><br><br>
+
+    <button onclick="showAlert()">Book Now</button>
+  </form>
+
+  <script>
+    function showAlert() {
+      alert('Your gym equipment has been successfully booked!');
+    }
+  </script>
+</body>
+</html>
